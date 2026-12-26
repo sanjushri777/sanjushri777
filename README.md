@@ -1,18 +1,30 @@
-# 💫 About Me:
-👯 I’m currently working on  <br>- Developing a machine learning model for trading strategies.  <br><br>🤝 I’m looking for help with  <br>- Enhancing prediction accuracy and backtesting frameworks.  <br><br>🌱 I’m currently learning  <br>- Financial modeling and reinforcement learning for trading.  <br><br>💬 Ask me about  <br>- Machine learning applications in finance and Python programming.  <br><br>⚡ Fun fact  <br>- I believe every dataset tells a story!  
+# Sanjushri A
 
+**Computer Vision | Edge AI | Applied AI Engineering**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Sanjushri Ayyapparaja) 
+I am a final-year Computer Science and Engineering student with hands-on experience in industrial computer vision and automotive perception. My focus is on building reliable AI systems for real-world problems, from understanding the problem and designing the pipeline to evaluating and deploying the solution.
 
-# 💻 Tech Stack:
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat-square&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat-square&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat-square&logo=PyTorch&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sanjushri777&theme=aura&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=sanjushri777&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=sanjushri777&theme=aura&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Experience
 
----
-[![](https://visitcount.itsvg.in/api?id=sanjushri777&icon=7&color=8)](https://visitcount.itsvg.in)
+- **Renault Nissan Automotive India** — Industrial computer vision, visual quality inspection and edge AI. Recognized with an Outstanding Intern Award.
+- **KIRA Autonomy** — Automotive perception and AI software engineering for assisted driving.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [VIZHI AI](https://github.com/sanjushri777/VIZHI-AI) | AI-assisted wearable technology for accessibility |
+| [Q-DRIVE AI](https://www.linkedin.com/posts/sanjushriayyapparaja_innovent2026-innovent2026-qdrive-activity-7362010065144336384-81v2) | Quantum-inspired routing for autonomous mobile robots; shortlisted among the top 31 teams in Tata Technologies InnoVent 2026 |
+
+### Technical focus
+
+- **Computer vision:** OpenCV, YOLO, object detection, segmentation and tracking
+- **Machine learning:** Python, PyTorch, model evaluation and optimization
+- **Edge deployment:** NVIDIA Jetson, TensorRT, ONNX
+- **Applied AI:** Industrial inspection, automotive perception and intelligent automation
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/sanjushriayyapparaja) · [GitHub](https://github.com/sanjushri777)
+
+Open to opportunities in applied AI, computer vision and intelligent systems.
