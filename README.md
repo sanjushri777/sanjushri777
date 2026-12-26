@@ -20,23 +20,13 @@ I enjoy the full engineering lifecycle: understanding the problem, designing the
 
 ## Industry experience
 
-### KIRA Autonomy | Automotive AI & Perception
+### KIRA Autonomy | Founding Engineer Intern – Deep Learning for HMI
 
-- Multi-sensor perception, including LiDAR–camera geometry, calibration and coordinate transformations.
-- Computer vision workflows for segmentation, object tracking, occupancy estimation and bird's-eye-view perception.
-- Hardware-aware model compression and inference optimization for real-time perception, exploring quantization, knowledge distillation and efficient model architectures.
-- GPU and edge-device benchmarking, latency profiling, and accuracy–performance trade-off evaluation.
-- Data processing and Unity-based HMI visualization for automotive applications.
+Working on applied AI and software engineering for automotive applications. Detailed company projects are confidential.
 
 ### Renault Nissan Automotive India (RNAIPL) | Computer Vision & Data Analytics
 
-| Engineering project | What I worked on |
-| :--- | :--- |
-| Mastic sealer inspection | Real-time YOLO and OpenCV inspection of automotive door assemblies, validation logic and edge deployment with NVIDIA Jetson and TensorRT. |
-| Multi-camera sill finisher inspection | Component detection and assembly verification using simultaneous industrial camera streams and automated quality feedback. |
-| Vehicle identification and label verification | QR scanning and OCR to verify VIN and export-label information. |
-| Vehicle size intelligence | Power BI dashboards, data preparation and DAX-based analysis of passenger-vehicle trends. |
-| Plant logistics and digital twins | Storage and line-feeding analysis, simulation-based optimization and manufacturing analytics. |
+Contributed to industrial computer vision, edge AI, manufacturing analytics and digital twin projects with the Digital Innovation team.
 
 **Recognition:** Outstanding Intern Award, Renault Nissan Automotive India.
 
