@@ -2,7 +2,7 @@
 
 # Sanjushri A
 
-**Applied AI Engineer · Computer Vision · Edge AI · Intelligent Systems**
+**Applied AI Engineer · Computer Vision · Model Optimization · Edge AI**
 
 Final-year B.E. Computer Science and Engineering | Saveetha Engineering College
 
@@ -14,7 +14,7 @@ Final-year B.E. Computer Science and Engineering | Saveetha Engineering College
 
 ## About
 
-I build AI-enabled systems that connect research and real-world engineering. My experience spans automotive perception, industrial computer vision, edge deployment, data analytics, and intelligent automation.
+I build AI-enabled systems that connect research and real-world engineering. My experience spans automotive perception, industrial computer vision, hardware-aware model optimization, edge deployment, and data-driven intelligent systems.
 
 I enjoy the full engineering lifecycle: understanding the problem, designing the system, preparing data, evaluating models, optimizing inference, and integrating solutions into practical workflows.
 
@@ -24,7 +24,9 @@ I enjoy the full engineering lifecycle: understanding the problem, designing the
 
 - Multi-sensor perception, including LiDAR–camera geometry, calibration and coordinate transformations.
 - Computer vision workflows for segmentation, object tracking, occupancy estimation and bird's-eye-view perception.
-- Real-time inference optimization, model evaluation, data processing and HMI visualization for automotive applications.
+- Hardware-aware model compression and inference optimization for real-time perception, exploring quantization, knowledge distillation and efficient model architectures.
+- GPU and edge-device benchmarking, latency profiling, and accuracy–performance trade-off evaluation.
+- Data processing and Unity-based HMI visualization for automotive applications.
 
 ### Renault Nissan Automotive India (RNAIPL) | Computer Vision & Data Analytics
 
@@ -53,10 +55,11 @@ I enjoy the full engineering lifecycle: understanding the problem, designing the
 | Area | Technologies and concepts |
 | :--- | :--- |
 | AI and vision | YOLO, Python, PyTorch, OpenCV, segmentation, tracking, OCR |
-| Edge AI | NVIDIA Jetson, ONNX, TensorRT, CUDA, inference optimization |
+| Model compression & optimization | Knowledge distillation, FP16/INT8 quantization, hardware-aware optimization, efficient model architectures, inference-pipeline optimization |
+| Edge AI & performance engineering | NVIDIA Jetson, ONNX, TensorRT, CUDA, GPU profiling, real-time inference, latency and accuracy benchmarking |
 | Perception | Multi-sensor data, calibration, coordinate geometry, occupancy, BEV |
 | Data and analytics | SQL, Pandas, NumPy, Power BI, DAX, Power Query |
-| Platforms | GCP, Unity, Streamlit, Git, Flutter |
+| Simulation & platforms | Unity (HMI visualization), GCP, Streamlit, Git, Flutter |
 
 <details>
 <summary>GitHub public activity</summary>
@@ -71,7 +74,7 @@ I enjoy the full engineering lifecycle: understanding the problem, designing the
 
 <div align="center">
 
-**Open to early-career opportunities in applied AI, computer vision, edge AI, and intelligent manufacturing.**
+**Open to early-career opportunities in applied AI, computer vision, model optimization, edge AI, and intelligent manufacturing.**
 
 </div>
 
